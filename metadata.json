@@ -1,0 +1,5 @@
+{
+  "name": "Gemini-Flow PPT Generator",
+  "description": "A smart presentation generation system using Gemini 3 to transform raw text into structured McKinsey-style slide decks.",
+  "requestFramePermissions": []
+}
